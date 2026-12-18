@@ -1,6 +1,30 @@
 [
   {
     "ParameterKey": "Environment",
-    "ParameterValue": "dev"
+    "ParameterValue": "uni-prod"
+  },
+  {
+    "ParameterKey": "ExistingVpcId",
+    "ParameterValue": "vpc-0abec36b2050c00f0"
+  },
+  {
+    "ParameterKey": "ExistingPrivateSubnet1",
+    "ParameterValue": "subnet-065ab44a7f1f646b2"
+  },
+  {
+    "ParameterKey": "ExistingPrivateSubnet2",
+    "ParameterValue": "subnet-0d7ca6d4d17d3784e"
+  },
+  {
+    "ParameterKey": "ExistingDefaultSecurityGroupId",
+    "ParameterValue": "sg-03b82c8b2d939cebb"
+  },
+  {
+    "ParameterKey": "ExistingS3EndpointId",
+    "ParameterValue": "vpce-0e2c0dadf54c0e5bd"
+  },
+  {
+    "ParameterKey": "ExistingDynamoDBEndpointId",
+    "ParameterValue": "vpce-037ec4c7808d50bb9"
   }
 ]
